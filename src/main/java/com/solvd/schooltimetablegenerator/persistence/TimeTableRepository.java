@@ -5,6 +5,7 @@ import com.solvd.schooltimetablegenerator.domain.Timetable;
 import org.apache.ibatis.annotations.Param;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface TimeTableRepository {
 
@@ -15,8 +16,8 @@ public interface TimeTableRepository {
 
     void delete( Long id);
 
-    Subject selectById(Long id);
+    Optional<Timetable> selectById(Long id);
 
-    List<Subject> selectAll();
+    List<Timetable> selectAll();
 
 }

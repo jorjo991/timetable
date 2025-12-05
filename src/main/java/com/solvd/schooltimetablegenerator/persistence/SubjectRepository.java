@@ -4,6 +4,7 @@ import com.solvd.schooltimetablegenerator.domain.Classroom;
 import com.solvd.schooltimetablegenerator.domain.Subject;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface SubjectRepository {
 
@@ -13,7 +14,7 @@ public interface SubjectRepository {
 
     void delete( Long id);
 
-    Subject selectById(Long id);
+    Optional<Subject> selectById(Long id);
 
     List<Subject> selectAll();
 }

@@ -4,6 +4,7 @@ import com.solvd.schooltimetablegenerator.domain.Teacher;
 import org.apache.ibatis.annotations.Param;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface TeacherRepository {
 
@@ -13,7 +14,7 @@ public interface TeacherRepository {
 
     void delete( Long id);
 
-    Teacher selectById(Long id);
+    Optional<Teacher> selectById(Long id);
 
     List<Teacher> selectAll();
 }

@@ -6,6 +6,7 @@ import org.apache.ibatis.session.SqlSession;
 import org.apache.ibatis.session.SqlSessionFactory;
 
 import java.util.List;
+import java.util.Optional;
 
 public class SubjectRepositoryImp implements SubjectRepository {
 
@@ -42,7 +43,7 @@ public class SubjectRepositoryImp implements SubjectRepository {
     }
 
     @Override
-    public Subject selectById(Long id) {
+    public Optional<Subject> selectById(Long id) {
         try (SqlSession session = sqlSessionFactory.openSession()) {
             SubjectRepository subjectRepository = session.getMapper(SubjectRepository.class);
             return subjectRepository.selectById(id);

@@ -5,6 +5,7 @@ import com.solvd.schooltimetablegenerator.domain.Timetable;
 import com.solvd.schooltimetablegenerator.persistence.TimeTableRepository;
 
 import java.util.List;
+import java.util.Optional;
 
 public class TimeTableRepositoryImp implements TimeTableRepository {
 
@@ -24,12 +25,12 @@ public class TimeTableRepositoryImp implements TimeTableRepository {
     }
 
     @Override
-    public Subject selectById(Long id) {
+    public Optional<Timetable> selectById(Long id) {
         return null;
     }
 
     @Override
-    public List<Subject> selectAll() {
+    public List<Timetable> selectAll() {
         return List.of();
     }
 }

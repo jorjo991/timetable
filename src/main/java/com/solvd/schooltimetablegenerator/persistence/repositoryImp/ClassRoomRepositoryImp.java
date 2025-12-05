@@ -6,6 +6,7 @@ import org.apache.ibatis.session.SqlSession;
 import org.apache.ibatis.session.SqlSessionFactory;
 
 import java.util.List;
+import java.util.Optional;
 
 public class ClassRoomRepositoryImp implements ClassRoomRepository {
 
@@ -42,7 +43,7 @@ public class ClassRoomRepositoryImp implements ClassRoomRepository {
     }
 
     @Override
-    public Classroom selectById(Long id) {
+    public Optional<Classroom> selectById(Long id) {
         try (SqlSession session = sqlSessionFactory.openSession()) {
             ClassRoomRepository classRoomRepository = session.getMapper(ClassRoomRepository.class);
             return classRoomRepository.selectById(id);

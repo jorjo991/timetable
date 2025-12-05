@@ -3,6 +3,7 @@ package com.solvd.schooltimetablegenerator.persistence;
 import com.solvd.schooltimetablegenerator.domain.Classroom;
 
 import java.util.List;
+import java.util.Optional;
 
 public interface ClassRoomRepository {
 
@@ -12,7 +13,7 @@ public interface ClassRoomRepository {
 
     void delete( Long id);
 
-    Classroom selectById(Long id);
+    Optional<Classroom> selectById(Long id);
 
     List<Classroom> selectAll();
 }

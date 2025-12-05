@@ -7,6 +7,7 @@ import org.apache.ibatis.session.SqlSession;
 import org.apache.ibatis.session.SqlSessionFactory;
 
 import java.util.List;
+import java.util.Optional;
 
 public class TeacherRepositoryImp implements TeacherRepository {
 
@@ -45,7 +46,7 @@ public class TeacherRepositoryImp implements TeacherRepository {
     }
 
     @Override
-    public Teacher selectById(Long id) {
+    public Optional<Teacher> selectById(Long id) {
 
         try (SqlSession session = sqlSessionFactory.openSession()) {
             TeacherRepository teacherRepository = session.getMapper(TeacherRepository.class);
