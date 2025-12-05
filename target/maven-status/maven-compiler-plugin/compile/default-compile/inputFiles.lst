@@ -1,0 +1,17 @@
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\domain\Classroom.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\domain\Subject.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\domain\Teacher.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\domain\Timetable.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\Main.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\ClassRoomRepository.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\connection\DatabaseConfig.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\repositoryImp\ClassRoomRepositoryImp.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\repositoryImp\MyBatisUtil.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\repositoryImp\SubjectRepositoryImp.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\repositoryImp\TeacherRepositoryImp.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\repositoryImp\TimTableRepositoryImp.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\SubjectRepository.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\TeacherRepository.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\persistence\TimeTableRepository.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\service\algorithm\dna\TimetableChromosome.java
+C:\Users\Admin\Desktop\SolvdProject\school-timetable-generator\src\main\java\com\solvd\schooltimetablegenerator\service\algorithm\TimeTableGeneticAlgorithm.java
